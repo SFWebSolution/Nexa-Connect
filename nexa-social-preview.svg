@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102f56"/><stop offset="1" stop-color="#061225"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#b)"/>
+<circle cx="1000" cy="90" r="310" fill="#1a6db3" opacity=".12"/><circle cx="80" cy="600" r="270" fill="#19a2c3" opacity=".1"/>
+<rect x="105" y="150" width="95" height="95" rx="24" fill="#0d2a4c" stroke="#4d9be9" stroke-width="2"/>
+<path d="M132 218v-42h9l27 28v-28h9v42h-9l-27-28v28z" fill="#79c9ff"/>
+<text x="235" y="220" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="8">NEXA CONNECT</text>
+<text x="105" y="360" fill="#f3f8ff" font-family="Arial,sans-serif" font-size="72" font-weight="700">Your People. Your Story.</text>
+<text x="108" y="425" fill="#9fc6ee" font-family="Arial,sans-serif" font-size="30">One gateway to the Nexa ecosystem.</text>
+</svg>
