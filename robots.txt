@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the placeholder with the final public domain before deployment.
+Sitemap: https://YOUR-NEXA-CONNECT-DOMAIN/sitemap.xml
